@@ -1,7 +1,7 @@
 <div align="center">
 
-# DOSE-Innovation-SE
-### Innovation-guided feature modulation for compact diffusion speech enhancement
+# InnoDiff-SE
+# InnoDiff-SE: Innovation-Guided Diffusion for Compact Speech Enhancement
 
 **171.05× conditioning compression · 56.56% fewer model parameters**
 
