@@ -1,0 +1,6 @@
+# Attribution and release checklist
+- Original DOSE: Wenxin Tai, Yue Lei, Fan Zhou, Goce Trajcevski, Ting Zhong, *DOSE: Diffusion Dropout with Adaptive Prior for Speech Enhancement*, NeurIPS 2023. [Repository at notebook-pinned revision](https://github.com/ICDM-UESTC/DOSE/tree/840f6344c57ef1c0f493537206754d9ba93741e0). Model, training, sampler and metric code in the source notebooks were adapted from DOSE.
+- LMNT/DiffWave-derived code: Copyright 2020 LMNT, Inc. Apache License 2.0; the supplied notebook's full license is preserved in `LICENSES/Apache-2.0.txt`.
+- This repository reorganizes the supplied baseline and V2.7 notebooks; added modules/configurations/tests are a packaging refactor, not new experimental evidence.
+- No blanket license has been assigned to the whole project. Before making a public GitHub repository, confirm upstream DOSE/metric code redistribution terms and select a license for your own contributions. Public availability alone is not permission to redistribute. If rights cannot be established, keep the repository private or replace the affected implementation with independently written code and retain attribution.
+- No dataset files, model checkpoints, or raw per-utterance output CSVs were supplied. Embedded audio playback has been excluded; re-run to produce audio locally.

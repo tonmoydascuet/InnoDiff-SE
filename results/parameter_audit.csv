@@ -1,0 +1,14 @@
+component,baseline,innovation,statistics_only
+embedding_128_to_512,66048,0,0
+embedding_512_to_512,262656,0,0
+block_dense_projection,984960,0,0
+gain_bias,0,1920,1920
+diffusion_slope,0,1920,1920
+observation_slope,0,1920,1920
+feature_bias,0,1920,1920
+other_layers,995137,995137,995137
+unused_legacy,131,131,131
+conditioning_total,1313664,7680,7680
+nonconditioning_total,995268,995268,995268
+registered_total,2308932,1002948,1002948
+forward_used_total,2308801,1002817,1002817

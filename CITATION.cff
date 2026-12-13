@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this experimental repository, please cite the original DOSE paper and credit the repository contributors."
+title: "DOSE V2.7: Innovation-Guided Feature Modulation for Speech Enhancement"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Das
+    given-names: Tonmoy
+references:
+  - type: conference-paper
+    title: "DOSE: Diffusion Dropout with Adaptive Prior for Speech Enhancement"
+    authors:
+      - family-names: Tai
+        given-names: Wenxin
+      - family-names: Lei
+        given-names: Yue
+      - family-names: Zhou
+        given-names: Fan
+      - family-names: Trajcevski
+        given-names: Goce
+      - family-names: Zhong
+        given-names: Ting
+    year: 2023
+    url: https://proceedings.neurips.cc/paper_files/paper/2023/hash/7e966a12c2d6307adb8809aaa9acf057-Abstract-Conference.html
