@@ -1,7 +1,7 @@
 <div align="center">
 
 # InnoDiff-SE
-# InnoDiff-SE: Innovation-Guided Diffusion for Compact Speech Enhancement
+# Innovation-Guided Diffusion for Compact Speech Enhancement
 
 **171.05× conditioning compression · 56.56% fewer model parameters**
 
